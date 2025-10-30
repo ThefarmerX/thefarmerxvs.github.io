@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>✨ PELUCHES INSANOS ✨</title>
+<style>
+  body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(180deg, #ffcc70, #ffe9d6);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+  header {
+    background-color: #ff4b6e;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 2em;
+    font-weight: bold;
+    letter-spacing: 2px;
+    animation: slideDown 1s ease;
+  }
+  @keyframes slideDown {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  .container {
+    padding: 20px;
+  }
+  h2 {
+    color: #ff4b6e;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 0 #fff;
+  }
+  .carousel {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+  }
+  .carousel::-webkit-scrollbar {
+    height: 8px;
+  }
+  .carousel::-webkit-scrollbar-thumb {
+    background-color: #ff4b6e;
+    border-radius: 10px;
+  }
+  .card {
+    background: #fffefc;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    flex: 0 0 200px;
+    padding: 10px;
+    animation: fadeIn 1s ease;
+  }
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .price {
+    color: #ff4b6e;
+    font-weight: bold;
+    margin: 5px 0;
+  }
+  select, input {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ff4b6e;
+  }
+  button {
+    background: #ff4b6e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 15px;
+    margin-top: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: #e03c5e;
+  }
+  #carrito {
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    margin: 20px;
+  }
+  #qrModal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+  }
+  #qrBox {
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+  }
+  #qrBox img {
+    width: 200px;
+    height: 200px;
+    margin: 10px 0;
+  }
+</style>
+</head>
+<body>
+
+<header> PELUCHES INSANOS 🧸</header>
+
+<div class="container">
+  <h2>PELUCHES WAOS</h2>
+  <div class="carousel" id="fila1">
+    <div class="card">
+      <img src="1.jpg" alt="Mitsurimeow">
+      <h4>TETO</h4>
+      <p class="price">Bs 317</p>
+      <input type="number" min="1" value="1" id="cant1">
+      <button onclick="agregar('Mitsurimeow',317, 'cant1')">Agregar</button>
+    </div>
+    <div class="card">
+      <img src="2.jpg" alt="MuichiroMeow">
+      <h4>JIMBO</h4>
+      <p class="price">Bs 260</p>
+      <input type="number" min="1" value="1" id="cant2">
+      <button onclick="agregar('MuichiroMeow',260, 'cant2')">Agregar</button>
+    </div>
+    <div class="card">
+      <img src="3.jpg" alt="HawksMeow">
+      <h4>MIKU</h4>
+      <p class="price">Bs 317</p>
+      <input type="number" min="1" value="1" id="cant3">
+      <button onclick="agregar('HawksMeow',317, 'cant3')">Agregar</button>
+    </div>
+    <div class="card">
+      <img src="4.jpg" alt="124Meow">
+      <h4>REI</h4>
+      <p class="price">Bs 281</p>
+      <input type="number" min="1" value="1" id="cant4">
+      <button onclick="agregar('124Meow',281, 'cant4')">Agregar</button>
+    </div>
+    <div class="card">
+      <img src="5.jpg" alt="124Meow">
+      <h4>IJICHI</h4>
+      <p class="price">Bs 281</p>
+      <input type="number" min="1" value="1" id="cant4">
+      <button onclick="agregar('124Meow',281, 'cant4')">Agregar</button>
+    </div>
+    <div class="card">
+      <img src="6.jpg" alt="124Meow">
+      <h4>AQUINO ROBLOX</h4>
+      <p class="price">Bs 281</p>
+      <input type="number" min="1" value="1" id="cant4">
+      <button onclick="agregar('124Meow',281, 'cant4')">Agregar</button>
+    </div>
+    <div class="card">
+      <img src="7.jpg" alt="124Meow">
+      <h4>MEICA PAPEADORA</h4>
+      <p class="price">Bs 281</p>
+      <input type="number" min="1" value="1" id="cant4">
+      <button onclick="agregar('124Meow',281, 'cant4')">Agregar</button>
+    </div>
+    
+  </div>
+
+  <h2>LOS INSANOS CALAVERA</h2>
+  <div class="carousel" id="fila2">
+    <div class="card">
+      <img src="10.jpg" alt="Dragón Sylver">
+      <h4>GARFIELD EN OTRAS</h4>
+      <p class="price">Bs 316</p>
+      <input type="number" min="1" value="1" id="cant5">
+      <button onclick="agregar('Dragón Sylver',316, 'cant5')">Agregar</button>
+    </div>
+    <div class="card">
+      <img src="12.jpg" alt="Momo Plush">
+      <h4>TRALARERO NO WAY</h4>
+      <p class="price">Bs 280</p>
+      <input type="number" min="1" value="1" id="cant6">
+      <button onclick="agregar('Momo Plush',280, 'cant6')">Agregar</button>
+    </div>
+    <div class="card">
+      <img src="20.png" alt="Demon Plush">
+      <h4>PELUCHEDESUPUTAMADRE</h4>
+      <p class="price">Bs 290</p>
+      <input type="number" min="1" value="1" id="cant7">
+      <button onclick="agregar('Demon Plush',290, 'cant7')">Agregar</button>
+    </div>
+    <div class="card">
+      <img src="14.jpg" alt="Demon Plush">
+      <h4>GOLDSHIP</h4>
+      <p class="price">Bs 290</p>
+      <input type="number" min="1" value="1" id="cant7">
+      <button onclick="agregar('Demon Plush',290, 'cant7')">Agregar</button>
+    </div>
+  </div>
+</div>
+
+<div id="carrito">
+  <h2>🛒 RESUMEN DE COMPRAS</h2>
+  <ul id="listaCarrito"></ul>
+  <h3 id="total">Total: Bs 0</h3>
+  <button onclick="pagar()">Pagar</button>
+</div>
+
+<div id="qrModal">
+  <div id="qrBox">
+    <h3>Escanea para pagar</h3>
+    <img src="QR.png" alt="QR de pago">
+    <p>Envía tu comprobante por WhatsApp para confirmar tu pedido</p>
+    <button onclick="enviarWhatsApp()">Enviar por WhatsApp</button>
+    <br><br>
+    <button onclick="cerrarQR()">Cerrar</button>
+  </div>
+</div>
+
+<script>
+let carrito = [];
+function agregar(nombre, precio, inputId) {
+  let cantidad = parseInt(document.getElementById(inputId).value);
+  carrito.push({nombre, precio, cantidad});
+  actualizarCarrito();
+}
+function actualizarCarrito() {
+  let lista = document.getElementById('listaCarrito');
+  lista.innerHTML = '';
+  let total = 0;
+  carrito.forEach(item => {
+    total += item.precio * item.cantidad;
+    let li = document.createElement('li');
+    li.textContent = `${item.nombre} x${item.cantidad} - Bs ${item.precio * item.cantidad}`;
+    lista.appendChild(li);
+  });
+  document.getElementById('total').textContent = `Total: Bs ${total}`;
+}
+function pagar() {
+  document.getElementById('qrModal').style.display = 'flex';
+}
+function cerrarQR() {
+  document.getElementById('qrModal').style.display = 'none';
+}
+function enviarWhatsApp() {
+  let mensaje = "🧸 *MANDO COMPROBANDE DE LAS COMPRAS QUE SE REALIZO EN SU PAGINA DE PELUCHES* %0A";
+  let total = 0;
+  carrito.forEach(item => {
+    mensaje += `• ${item.nombre} x${item.cantidad} - Bs ${item.precio * item.cantidad}%0A`;
+    total += item.precio * item.cantidad;
+  });
+  mensaje += `%0A💰 *Total:* Bs ${total}%0A📍 *Comprobante enviado*`;
+  let url = `https://wa.me/59163723241?text=${mensaje}`;
+  window.open(url, '_blank');
+}
+</script>
+
+<iframe 
+  src="https://gemini.google.com/gem/1Rtxaj8zE0_FIetPdI-7dnMVqU71D_8MM?usp=sharing" 
+  width="380"
+  height="600"
+  style="
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 9999;
+  ">
+</iframe>
+</body>
+</html>
